@@ -1,0 +1,35 @@
+xml
+
+    4.0.0
+    com.skillexchange
+    SkillExchange
+    1.0
+    war
+
+    
+        11
+        11
+    
+
+    
+        
+            javax.servlet
+            javax.servlet-api
+            4.0.1
+            provided
+        
+        
+            javax.servlet.jsp
+            javax.servlet.jsp-api
+            2.3.3
+            provided
+        
+        
+            javax.servlet
+            jstl
+            1.2
+        
+        
+            mysql
+            mysql-connector-java
+            8.0.33

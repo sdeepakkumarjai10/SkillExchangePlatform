@@ -1,0 +1,23 @@
+## Setup Instructions
+
+1. Install MySQL and create database using `database.sql`
+2. Update password in `DBConnection.java` (line 7)
+3. Install Apache Tomcat (version 9+)
+4. Build project: `mvn clean package`
+5. Deploy the generated WAR file to Tomcat
+6. Access at `http://localhost:8080/SkillExchange/`
+
+## Features
+
+- User registration and login
+- Add skills (teach/learn)
+- Automatic matching based on complementary skills
+- View matched users with contact info
+- Simple and clean UI
+
+## Test It
+
+1. Register two users
+2. User 1: Add "Java" (teach) and "Photoshop" (learn)
+3. User 2: Add "Photoshop" (teach) and "Java" (learn)
+4. Click "Find Matches" to see the perfect match!
