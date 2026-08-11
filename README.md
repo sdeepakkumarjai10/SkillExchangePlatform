@@ -1,6 +1,5 @@
 Skill Exchange Platform
-A web-based platform where users can exchange skills by teaching what they know and learning what they want. Built with Java, JSP, MySQL, and HTML/CSS.
-🎯 Features
+A web-based platform where users can exchange skills by teaching what they know and learning what they want. Built with Java, JSP, MySQL, HTML, CSS, Java Script. 
 
 User Authentication: Register and login system
 Skill Management: Add and manage skills you can teach or want to learn
